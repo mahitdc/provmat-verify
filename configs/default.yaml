@@ -1,0 +1,66 @@
+# ProvMat-Verify v4 configuration
+seed: 42
+bootstrap_seed: 42
+calibration_version: "v4.0"
+
+paths:
+  data_dir: "data"
+  outputs_dir: "outputs"
+  checkpoints_dir: "outputs/checkpoints"
+
+split:
+  test_size: 0.20
+  dev_size: 0.20
+  random_state: 42
+
+alignment:
+  tau_hull: 0.10            # eV/atom accessibility threshold
+  ltol: 0.20
+  stol: 0.30
+  angle_tol: 5.0
+  exact_len_rel_tol: 0.03
+  exact_vol_rel_tol: 0.06
+  diff_poly_rel_tol: 0.15
+  restrict_to_expt: true
+
+calibration:
+  min_pairs: 30
+  target_far: 0.10
+  min_dev_coverage: 0.30
+  fe_quantile: 0.90
+  fe_clip_max: 0.40                   # eV/atom robust upper clip
+  bg_semilocal_quantile: 0.80
+  bg_semilocal_clip_max: 0.60         # eV robust upper clip (guards against false-metal tail)
+  bg_higher_quantile: 0.90
+  bg_higher_clip_max: 0.60            # eV robust upper clip for TB-mBJ higher-rung
+  tau_spread_formation_energy: 0.25   # eV/atom
+  tau_spread_band_gap: 1.00           # eV
+  semilocal_underest_margin: 0.15     # eV
+  metal_gap_threshold: 0.05           # eV
+  decision_multipliers: [0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 2.5, 3.0]
+
+invariants:
+  elemental_tol_ev_atom: 0.02
+  formation_energy_min_ev_atom: -10.0
+  formation_energy_max_ev_atom: 5.0
+  band_gap_ceiling_ev: 20.0
+
+baselines:
+  single_db_tol_formation_energy: 0.10  # eV/atom
+  single_db_tol_band_gap: 0.30          # eV
+  retrieval_sim_high: 0.75
+  retrieval_sim_low: 0.45
+
+llm:
+  base_url: "https://integrate.api.nvidia.com/v1"
+  model: "qwen/qwen4-35b-a3b"
+  models:
+    - "qwen/qwen4-35b-a3b"
+    - "nvidia/nemotron-3.5-lightning-30b-a3b"
+  max_rpm: 38
+  max_workers: 8
+  timeout_seconds: 90
+  num_samples: 4
+  temperature: 0.7
+  embedding_model: "all-MiniLM-L6-v2"
+  nli_model: "cross-encoder/nli-deberta-v3-base"

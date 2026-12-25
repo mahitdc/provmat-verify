@@ -1,0 +1,38 @@
+{
+  "experimental_datasets": {
+    "expt_formation_enthalpy": {
+      "n_rows": 1276,
+      "available_columns": [
+        "formula",
+        "pearson symbol",
+        "space group",
+        "mpid",
+        "oqmdid",
+        "e_form expt",
+        "e_form mp",
+        "e_form oqmd"
+      ],
+      "phase_column": "space group",
+      "method_column": "NOT_AVAILABLE: no method column in expt_formation_enthalpy",
+      "conditions_column": "NOT_AVAILABLE: no temperature/pressure/conditions column in expt_formation_enthalpy",
+      "n_polymorph_rows": 1188
+    },
+    "matbench_expt_gap": {
+      "n_rows": 4604,
+      "available_columns": [
+        "composition",
+        "gap expt"
+      ],
+      "phase_column": "NOT_AVAILABLE: no phase/spacegroup/polymorph column in matbench_expt_gap",
+      "method_column": "NOT_AVAILABLE: no method column in matbench_expt_gap",
+      "conditions_column": "NOT_AVAILABLE: no temperature/pressure/conditions column in matbench_expt_gap",
+      "n_polymorph_rows": 0,
+      "polymorph_subset_status": "NOT_AVAILABLE: matbench_expt_gap lacks phase labels"
+    }
+  },
+  "fractional_ood_formulas": {
+    "n_fractional_ood": 585,
+    "note": "Fractional-stoichiometry formulas excluded from ambient-bulk dev/test and saved to expt_fractional_ood.parquet."
+  },
+  "band_gap_higher_rung_calibration": "NOT_AVAILABLE: mp_bandgap_r2scan absent in MP summary API, leaving 0 comparable higher-rung pairs against JARVIS TB-mBJ (< min_pairs); TB-mBJ is recorded as supplementary evidence while semilocal envelopes gate band-gap checks."
+}

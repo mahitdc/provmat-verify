@@ -1,0 +1,133 @@
+{
+  "uses_expt_value_in_any_confidence_score": false,
+  "confidence_specs": [
+    {
+      "method_group": "Interval methods (ProvMat-Verify, A1, A1b, A2, A2b, A3, A4, A5, B1-MP, B1-JARVIS, B2)",
+      "formula": "Unverifiable->0.0; HARD_INVARIANT->1.0; Supported->min(1,0.5+min(v-low,high-v)/width); Contradicted->min(1,0.5+max(low-v,v-high)/width)",
+      "uses_expt_value": false
+    },
+    {
+      "method_group": "B3: Numeric SC (b3_numeric_sc)",
+      "formula": "Unverifiable->0.0; Supported->0.5+0.5*(agreement-th_high)/(1-th_high); Contradicted->0.5+0.5*(th_low-agreement)/th_low (from greedy vs sample numerics only)",
+      "uses_expt_value": false
+    },
+    {
+      "method_group": "B3: SelfCheck-NLI (b3_selfcheck_nli)",
+      "formula": "Unverifiable->0.0; Contradicted->0.5+0.5*(p_contra-th_high)/(1-th_high); Supported->0.5+0.5*(th_low-p_contra)/th_low (from DeBERTa NLI over samples only)",
+      "uses_expt_value": false
+    },
+    {
+      "method_group": "B4: Retrieval Sim. (b4_retrieval_semantic)",
+      "formula": "Unverifiable->0.0; Supported->0.5+0.5*(max_sim-sim_high)/(1-sim_high); Contradicted->0.5+0.5*(sim_low-max_sim)/sim_low (from MiniLM cosine vs DB text only)",
+      "uses_expt_value": false
+    },
+    {
+      "method_group": "B5: HalluMat-style (b5_hallumat_style)",
+      "formula": "Unverifiable->0.0; Supported->0.5+0.5*(combined_support-sup_high)/(1-sup_high); Contradicted->0.5+0.5*max((db_contra-contra_high)/(1-contra_high),(sup_low-combined_support)/sup_low) (from SC+MiniLM+DeBERTa only)",
+      "uses_expt_value": false
+    }
+  ],
+  "per_method_answered_score_stats": {
+    "provmat_verify": {
+      "n_answered": 683,
+      "min": 0.5,
+      "median": 0.8830211075676196,
+      "max": 1.0
+    },
+    "b1_mp_only": {
+      "n_answered": 1048,
+      "min": 0.5,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "b1_jarvis_only": {
+      "n_answered": 856,
+      "min": 0.5,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "b2_naive_multidb": {
+      "n_answered": 1066,
+      "min": 0.5,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "b3_numeric_sc": {
+      "n_answered": 968,
+      "min": 0.5833333333333333,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "b3_selfcheck_nli": {
+      "n_answered": 943,
+      "min": 0.5000311136245728,
+      "median": 0.9982054233551025,
+      "max": 0.999868631362915
+    },
+    "b4_retrieval_semantic": {
+      "n_answered": 677,
+      "min": 0.5005135536193848,
+      "median": 0.5818040370941162,
+      "max": 0.7847275733947754
+    },
+    "b5_hallumat_style": {
+      "n_answered": 782,
+      "min": 0.5010597388156586,
+      "median": 0.5926364976718711,
+      "max": 0.7166517105969515
+    },
+    "a1_metadata_gate_only": {
+      "n_answered": 683,
+      "min": 0.5,
+      "median": 0.8830211075676196,
+      "max": 1.0
+    },
+    "a1b_functional_guard": {
+      "n_answered": 937,
+      "min": 0.5,
+      "median": 0.9678020223523147,
+      "max": 1.0
+    },
+    "a2_phase_agnostic": {
+      "n_answered": 697,
+      "min": 0.5,
+      "median": 0.8766997153533218,
+      "max": 1.0
+    },
+    "a2b_phase_agnostic_no_hull": {
+      "n_answered": 663,
+      "min": 0.5,
+      "median": 0.8334627843369019,
+      "max": 1.0
+    },
+    "a3_fixed_tol": {
+      "n_answered": 941,
+      "min": 0.5,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "a4_binary_forced": {
+      "n_answered": 1156,
+      "min": 0.0,
+      "median": 0.876669546868783,
+      "max": 1.0
+    },
+    "a5_one_db_mp": {
+      "n_answered": 682,
+      "min": 0.5,
+      "median": 0.9344870084636605,
+      "max": 1.0
+    }
+  },
+  "ast_zero_expt_leakage_verified": true,
+  "checked_files": [
+    "provmat_verify/pipeline/verifier.py",
+    "provmat_verify/pipeline/provenance.py",
+    "provmat_verify/baselines/single_db.py",
+    "provmat_verify/baselines/naive_multidb.py",
+    "provmat_verify/baselines/sampling.py",
+    "provmat_verify/baselines/retrieval_semantic.py",
+    "provmat_verify/eval/metrics.py"
+  ],
+  "violations": []
+}

@@ -1,0 +1,56 @@
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.secret
+secrets.*
+credentials.*
+*api_key*
+
+# Data & frozen outputs stay tracked for reproducibility; ignore only scratch checkpoints/temp runs
+outputs/checkpoints/
+outputs/old/
+checkpoints/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Temporary files and model checkpoints
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+checkpoints/
+
+# OS metadata
+.DS_Store
+Thumbs.db

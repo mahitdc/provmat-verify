@@ -1,0 +1,12 @@
+method,n_total,unverifiable_rate,false_supported_rate,false_contradicted_rate
+provmat_verify,1043.0,1.0,0.0,0.0
+mp_pbe_fixed,1043.0,0.1975071907957814,0.551294343240652,0.25119846596356665
+jarvis_only,1043.0,0.4084372003835091,0.4189837008628955,0.1725790987535954
+naive_multidb,1043.0,0.18120805369127516,0.6414189837008629,0.17737296260786195
+ablation_metadata_gate_only,1043.0,1.0,0.0,0.0
+ablation_functional_guard,1043.0,1.0,0.0,0.0
+ablation_phase_agnostic,1043.0,1.0,0.0,0.0
+ablation_phase_agnostic_no_hull,1043.0,1.0,0.0,0.0
+ablation_fixed_tol,1043.0,1.0,0.0,0.0
+ablation_binary_forced,1043.0,0.0,0.0,1.0
+ablation_one_db_mp,1043.0,1.0,0.0,0.0

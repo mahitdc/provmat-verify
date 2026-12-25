@@ -1,0 +1,20 @@
+{
+  "model": "gemma-4-26b-a4b-it",
+  "n_total_queried": 386,
+  "n_extraction_failed": 1,
+  "by_category": {
+    "formula_mismatch": 1
+  },
+  "by_property": {
+    "band_gap": 1
+  },
+  "sample_raw_replies": [
+    {
+      "item_id": "gemma-4-26b-a4b-it__test_expt_352",
+      "original_formula": "NdBRh3",
+      "property": "band_gap",
+      "category": "formula_mismatch",
+      "raw_reply_preview": "The ambient bulk electronic band gap of $\\text{NdBr}_3$ is approximately $3.5\\text{ eV}$."
+    }
+  ]
+}

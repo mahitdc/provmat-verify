@@ -1,0 +1,15 @@
+{
+  "n_total_rows": 5151,
+  "random_split": {
+    "n_dev_rows": 4120,
+    "n_test_rows": 1031,
+    "leaked_chemsys_count": 284,
+    "leaked_chemsys_frac_of_test": 0.29521829521829523
+  },
+  "chemsys_group_split": {
+    "n_dev_rows": 4108,
+    "n_test_rows": 1043,
+    "leaked_chemsys_count": 0,
+    "leaked_chemsys_frac_of_test": 0.0
+  }
+}

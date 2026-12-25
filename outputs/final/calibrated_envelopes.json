@@ -1,0 +1,157 @@
+{
+  "calibration_version": "v4.0",
+  "min_pairs": 30,
+  "metal_gap_threshold": 0.05,
+  "n_calibration_chemsys": 2125,
+  "n_test_chemsys_excluded": 797,
+  "formation_energy": {
+    "n_pairs": 3730,
+    "min_pairs_required": 30,
+    "sufficient_calibration": true,
+    "status": "CALIBRATED",
+    "mae": 0.10816287729707105,
+    "median": 0.06872640062499916,
+    "q80": 0.18148245677777694,
+    "q90": 0.2484497460642363,
+    "q95": 0.3112100108492812,
+    "quantile_used": 0.9,
+    "raw_quantile_tol": 0.2484497460642363,
+    "clip_max": 0.4,
+    "calibrated_tol": 0.2484497460642363
+  },
+  "band_gap_semilocal": {
+    "n_pairs": 1028,
+    "min_pairs_required": 30,
+    "sufficient_calibration": true,
+    "status": "CALIBRATED",
+    "mae": 0.28839271228390806,
+    "median": 0.13914999999999977,
+    "q80": 0.3757999999999998,
+    "q90": 0.6146900000000006,
+    "q95": 1.0608087200185063,
+    "quantile_used": 0.8,
+    "raw_quantile_tol": 0.3757999999999998,
+    "clip_max": 0.6,
+    "calibrated_tol": 0.3757999999999998,
+    "n_total_pairs": 3730,
+    "n_nonmetal_pairs": 1028
+  },
+  "band_gap_higher_rung": {
+    "n_pairs": 0,
+    "min_pairs_required": 30,
+    "sufficient_calibration": false,
+    "status": "INSUFFICIENT_CALIBRATION",
+    "calibrated_tol": null
+  },
+  "stratified_by_structure_class": {
+    "formation_energy": {
+      "exact": {
+        "n_pairs": 2817,
+        "min_pairs_required": 30,
+        "sufficient_calibration": true,
+        "status": "CALIBRATED",
+        "mae": 0.09077192197975026,
+        "median": 0.05912843635775733,
+        "q80": 0.1485180189062488,
+        "q90": 0.20906096696666254,
+        "q95": 0.2659123500222214,
+        "quantile_used": 0.9,
+        "raw_quantile_tol": 0.20906096696666254,
+        "clip_max": 0.4,
+        "calibrated_tol": 0.20906096696666254
+      },
+      "equivalent": {
+        "n_pairs": 913,
+        "min_pairs_required": 30,
+        "sufficient_calibration": true,
+        "status": "CALIBRATED",
+        "mae": 0.1618214984678188,
+        "median": 0.11473115415948276,
+        "q80": 0.25503774631428544,
+        "q90": 0.3338335230294377,
+        "q95": 0.41123253300000134,
+        "quantile_used": 0.9,
+        "raw_quantile_tol": 0.3338335230294377,
+        "clip_max": 0.4,
+        "calibrated_tol": 0.3338335230294377
+      }
+    },
+    "band_gap_semilocal": {
+      "exact": {
+        "n_pairs": 646,
+        "min_pairs_required": 30,
+        "sufficient_calibration": true,
+        "status": "CALIBRATED",
+        "mae": 0.20870901428260746,
+        "median": 0.11119999999999974,
+        "q80": 0.2573999999999996,
+        "q90": 0.4375500000000001,
+        "q95": 0.5684832905564616,
+        "quantile_used": 0.8,
+        "raw_quantile_tol": 0.2573999999999996,
+        "clip_max": 0.6,
+        "calibrated_tol": 0.2573999999999996,
+        "n_total_pairs": 2817,
+        "n_nonmetal_pairs": 646
+      },
+      "equivalent": {
+        "n_pairs": 382,
+        "min_pairs_required": 30,
+        "sufficient_calibration": true,
+        "status": "CALIBRATED",
+        "mae": 0.4231457722546939,
+        "median": 0.20004999999999962,
+        "q80": 0.62616,
+        "q90": 1.08110057231054,
+        "q95": 1.4766199999999992,
+        "quantile_used": 0.8,
+        "raw_quantile_tol": 0.62616,
+        "clip_max": 0.6,
+        "calibrated_tol": 0.6,
+        "n_total_pairs": 913,
+        "n_nonmetal_pairs": 382
+      }
+    }
+  },
+  "stratified_by_functional_rung": {
+    "formation_energy_mp2020_vs_optb88": {
+      "n_pairs": 3730,
+      "min_pairs_required": 30,
+      "sufficient_calibration": true,
+      "status": "CALIBRATED",
+      "mae": 0.10816287729707105,
+      "median": 0.06872640062499916,
+      "q80": 0.18148245677777694,
+      "q90": 0.2484497460642363,
+      "q95": 0.3112100108492812,
+      "quantile_used": 0.9,
+      "raw_quantile_tol": 0.2484497460642363,
+      "clip_max": 0.4,
+      "calibrated_tol": 0.2484497460642363
+    },
+    "band_gap_semilocal_pbe_vs_optb88": {
+      "n_pairs": 1028,
+      "min_pairs_required": 30,
+      "sufficient_calibration": true,
+      "status": "CALIBRATED",
+      "mae": 0.28839271228390806,
+      "median": 0.13914999999999977,
+      "q80": 0.3757999999999998,
+      "q90": 0.6146900000000006,
+      "q95": 1.0608087200185063,
+      "quantile_used": 0.8,
+      "raw_quantile_tol": 0.3757999999999998,
+      "clip_max": 0.6,
+      "calibrated_tol": 0.3757999999999998,
+      "n_total_pairs": 3730,
+      "n_nonmetal_pairs": 1028
+    },
+    "band_gap_higher_rung_tbmbj": {
+      "n_pairs": 0,
+      "min_pairs_required": 30,
+      "sufficient_calibration": false,
+      "status": "INSUFFICIENT_CALIBRATION",
+      "calibrated_tol": null
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "hallumat_differences": [
+    "Uses offline versioned Materials Project + JARVIS-DFT Parquet snapshots instead of live web/literature RAG.",
+    "Evaluates single extracted material-property claims from configured NIM models rather than HalluMatBench's full free-form prompt suite.",
+    "Uses SentenceTransformer (all-MiniLM-L6-v2) + CrossEncoder NLI (or lexical similarity + numeric consistency when --skip-nli is passed) instead of proprietary GPT-4 judge prompts."
+  ],
+  "used_pytorch_nli": true
+}

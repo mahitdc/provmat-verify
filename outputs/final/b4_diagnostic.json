@@ -1,0 +1,27 @@
+{
+  "use_pytorch_embeddings": true,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "default_thresholds": {
+    "sim_low": 0.45,
+    "sim_high": 0.75
+  },
+  "active_frozen_thresholds": {
+    "sim_low": 0.45,
+    "sim_high": 0.75
+  },
+  "n_claims_with_db_text": 1066,
+  "score_stats": {
+    "min": 0.558292031288147,
+    "median": 0.7684364318847656,
+    "p95": 0.8379101902246475,
+    "max": 0.8923637866973877
+  },
+  "count_ge_default_0_75": 677,
+  "count_ge_active_high": 677,
+  "count_le_active_low": 0,
+  "active_verdict_counts": {
+    "Supported": 677,
+    "Unverifiable": 479
+  },
+  "why_default_never_supported": "In lexical mode (max=0.5013) schema tokens ('Materials Project', 'space group', 'OptB88vdW') depress cosine below 0.75; even under MiniLM embeddings, short numeric claims vs multi-field DB prose calibrate differently, motivating dev-quantile thresholds."
+}

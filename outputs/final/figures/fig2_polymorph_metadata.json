@@ -1,0 +1,60 @@
+{
+  "formula": "GaP",
+  "property": "band_gap",
+  "tol_eff_ev": 0.2818499999999998,
+  "decision_multiplier": 0.75,
+  "shape1": {
+    "name": "Zinc-blende",
+    "polymorph_key": "GaP::mp-aaaaadru+JVASP-1393",
+    "mp_id": "mp-aaaaadru",
+    "jid": "JVASP-1393",
+    "space_group": 216,
+    "symbol": "F-43m",
+    "struct_match_class": "exact",
+    "e_hull_mp": 0.0,
+    "mp_bandgap_pbe": 1.5917000000000003,
+    "jarvis_bandgap_optb88": 1.482,
+    "env_low": 1.2001500000000003,
+    "env_high": 1.8735500000000003
+  },
+  "shape2": {
+    "name": "Wurtzite",
+    "polymorph_key": "GaP::mp-aaaaandq+JVASP-8184",
+    "mp_id": "mp-aaaaandq",
+    "jid": "JVASP-8184",
+    "space_group": 186,
+    "symbol": "P6\u2083mc",
+    "struct_match_class": "exact",
+    "e_hull_mp": 0.008458759999999899,
+    "mp_bandgap_pbe": 1.2984,
+    "jarvis_bandgap_optb88": 1.263,
+    "env_low": 0.9811500000000001,
+    "env_high": 1.58025
+  },
+  "unstable": {
+    "name": "High-Energy Tetragonal",
+    "polymorph_key": "GaP::mp-aaacdhil+JVASP-78755",
+    "mp_id": "mp-aaacdhil",
+    "space_group": 123,
+    "symbol": "P4/mmm",
+    "e_hull_mp": 0.5736601749999988,
+    "filtered_out_reason": "E_hull (0.574 eV/atom) > tau_hull (0.10 eV/atom)"
+  },
+  "example_claims": {
+    "supported": {
+      "value_ev": 1.45,
+      "verdict": "Supported",
+      "reason_code": "CONSENSUS_SUPPORTED"
+    },
+    "polymorph_conflict": {
+      "value_ev": 1.1,
+      "verdict": "Unverifiable",
+      "reason_code": "POLYMORPH_CONFLICT"
+    },
+    "contradicted": {
+      "value_ev": 0.5,
+      "verdict": "Contradicted",
+      "reason_code": "CONSENSUS_CONTRADICTED"
+    }
+  }
+}

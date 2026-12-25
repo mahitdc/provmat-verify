@@ -1,0 +1,7 @@
+slice,n,far,recall,precision_contradicted,coverage,risk,n_total,precision_supported,false_support_rate,selective_accuracy,abstain_rate,n_chemsys_clusters,far_ci_low,far_ci_high,recall_ci_low,recall_ci_high,precision_contradicted_ci_low,precision_contradicted_ci_high,precision_supported_ci_low,precision_supported_ci_high,false_support_rate_ci_low,false_support_rate_ci_high,coverage_ci_low,coverage_ci_high,selective_accuracy_ci_low,selective_accuracy_ci_high,risk_ci_low,risk_ci_high
+unseen_chemsys,0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,
+unseen_polymorphs,34,0.0,0.038461538461538464,1.0,0.029411764705882353,0.0,34.0,0.0,0.0,1.0,0.9705882352941176,17.0,0.0,0.0,0.0,0.11550000000000003,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.08823529411764706,1.0,1.0,0.0,0.0
+missing_records,26,0.0,0.0,0.0,0.0,0.0,26.0,0.0,0.0,1.0,1.0,13.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0
+conflicting_methods,2,0.0,0.0,0.0,0.0,0.0,2.0,0.0,0.0,1.0,1.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0
+incorrect_units,0,0.0,0.0,0.0,0.0,0.0,,,,,,,,,,,,,,,,,,,,,,
+incomplete_provenance,24,0.0,0.1111111111111111,1.0,0.2916666666666667,0.4285714285714286,24.0,0.4,0.16666666666666666,0.5714285714285714,0.7083333333333333,12.0,0.0,0.0,0.0,0.2504166666666668,1.0,1.0,0.0,1.0,0.0,0.43781250000000005,0.08333333333333333,0.5,0.0,1.0,0.0,1.0

@@ -1,0 +1,13 @@
+| method | n_total | unverifiable_rate | false_supported_rate | false_contradicted_rate |
+| --- | --- | --- | --- | --- |
+| provmat_verify | 1043.0000 | 1.0000 | 0.0000 | 0.0000 |
+| mp_pbe_fixed | 1043.0000 | 0.1975 | 0.5513 | 0.2512 |
+| jarvis_only | 1043.0000 | 0.4084 | 0.4190 | 0.1726 |
+| naive_multidb | 1043.0000 | 0.1812 | 0.6414 | 0.1774 |
+| ablation_metadata_gate_only | 1043.0000 | 1.0000 | 0.0000 | 0.0000 |
+| ablation_functional_guard | 1043.0000 | 1.0000 | 0.0000 | 0.0000 |
+| ablation_phase_agnostic | 1043.0000 | 1.0000 | 0.0000 | 0.0000 |
+| ablation_phase_agnostic_no_hull | 1043.0000 | 1.0000 | 0.0000 | 0.0000 |
+| ablation_fixed_tol | 1043.0000 | 1.0000 | 0.0000 | 0.0000 |
+| ablation_binary_forced | 1043.0000 | 0.0000 | 0.0000 | 1.0000 |
+| ablation_one_db_mp | 1043.0000 | 1.0000 | 0.0000 | 0.0000 |

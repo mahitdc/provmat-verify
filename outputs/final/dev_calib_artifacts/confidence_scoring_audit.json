@@ -1,0 +1,122 @@
+{
+  "uses_expt_value_in_any_confidence_score": false,
+  "confidence_specs": [
+    {
+      "method_group": "Interval methods (ProvMat-Verify, A1, A1b, A2, A2b, A3, A4, A5, B1-MP, B1-JARVIS, B2)",
+      "formula": "Unverifiable->0.0; HARD_INVARIANT->1.0; Supported->min(1,0.5+min(v-low,high-v)/width); Contradicted->min(1,0.5+max(low-v,v-high)/width)",
+      "uses_expt_value": false
+    },
+    {
+      "method_group": "B3: Numeric SC (b3_numeric_sc)",
+      "formula": "Unverifiable->0.0; Supported->0.5+0.5*(agreement-th_high)/(1-th_high); Contradicted->0.5+0.5*(th_low-agreement)/th_low (from greedy vs sample numerics only)",
+      "uses_expt_value": false
+    },
+    {
+      "method_group": "B3: SelfCheck-NLI (b3_selfcheck_nli)",
+      "formula": "Unverifiable->0.0; Contradicted->0.5+0.5*(p_contra-th_high)/(1-th_high); Supported->0.5+0.5*(th_low-p_contra)/th_low (from DeBERTa NLI over samples only)",
+      "uses_expt_value": false
+    },
+    {
+      "method_group": "B4: Retrieval Sim. (b4_retrieval_semantic)",
+      "formula": "Unverifiable->0.0; Supported->0.5+0.5*(max_sim-sim_high)/(1-sim_high); Contradicted->0.5+0.5*(sim_low-max_sim)/sim_low (from MiniLM cosine vs DB text only)",
+      "uses_expt_value": false
+    },
+    {
+      "method_group": "B5: HalluMat-style (b5_hallumat_style)",
+      "formula": "Unverifiable->0.0; Supported->0.5+0.5*(combined_support-sup_high)/(1-sup_high); Contradicted->0.5+0.5*max((db_contra-contra_high)/(1-contra_high),(sup_low-combined_support)/sup_low) (from SC+MiniLM+DeBERTa only)",
+      "uses_expt_value": false
+    }
+  ],
+  "per_method_answered_score_stats": {
+    "provmat_verify": {
+      "n_answered": 50,
+      "min": 0.5,
+      "median": 0.8648327305657713,
+      "max": 1.0
+    },
+    "b1_mp_only": {
+      "n_answered": 75,
+      "min": 0.5,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "b1_jarvis_only": {
+      "n_answered": 63,
+      "min": 0.5,
+      "median": 0.9636000000000002,
+      "max": 1.0
+    },
+    "b2_naive_multidb": {
+      "n_answered": 75,
+      "min": 0.5,
+      "median": 0.8484371557063239,
+      "max": 1.0
+    },
+    "b3_numeric_sc": {
+      "n_answered": 76,
+      "min": 0.6875,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "b3_selfcheck_nli": {
+      "n_answered": 84,
+      "min": 0.5000661611557007,
+      "median": 0.9965110421180725,
+      "max": 0.9996473789215088
+    },
+    "b4_retrieval_semantic": {
+      "n_answered": 46,
+      "min": 0.5074858665466309,
+      "median": 0.5774732828140259,
+      "max": 0.7187511920928955
+    },
+    "b5_hallumat_style": {
+      "n_answered": 54,
+      "min": 0.5077592800371349,
+      "median": 0.595693245859972,
+      "max": 0.8654440858147361
+    },
+    "a1_metadata_gate_only": {
+      "n_answered": 50,
+      "min": 0.5,
+      "median": 0.8648327305657713,
+      "max": 1.0
+    },
+    "a1b_functional_guard": {
+      "n_answered": 69,
+      "min": 0.5,
+      "median": 0.9711023623459527,
+      "max": 1.0
+    },
+    "a2_phase_agnostic": {
+      "n_answered": 52,
+      "min": 0.5,
+      "median": 0.8648327305657713,
+      "max": 1.0
+    },
+    "a2b_phase_agnostic_no_hull": {
+      "n_answered": 47,
+      "min": 0.5,
+      "median": 0.8163922097300862,
+      "max": 1.0
+    },
+    "a3_fixed_tol": {
+      "n_answered": 68,
+      "min": 0.5,
+      "median": 0.986194124218422,
+      "max": 1.0
+    },
+    "a4_binary_forced": {
+      "n_answered": 97,
+      "min": 0.0,
+      "median": 0.7390661444246412,
+      "max": 1.0
+    },
+    "a5_one_db_mp": {
+      "n_answered": 49,
+      "min": 0.5,
+      "median": 0.837168533736458,
+      "max": 1.0
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "n_items_queried": 1158,
+  "n_extracted_valid_unit": 1156,
+  "n_extraction_failed": 2,
+  "n_formula_mismatch": 2,
+  "n_other_extraction_failed": 0,
+  "n_ambiguous_unit": 0,
+  "formula_mismatch_items": [
+    {
+      "item_id": "poolside_laguna-xs-2.1__test_expt_352",
+      "model": "poolside/laguna-xs-2.1",
+      "expected_formula": "NdBRh3",
+      "extracted_formula": "NdRh3",
+      "property": "band_gap",
+      "greedy_reply": "The ambient bulk electronic band gap of NdRh3 is 0.15 eV."
+    },
+    {
+      "item_id": "gemma-4-26b-a4b-it__test_expt_352",
+      "model": "gemma-4-26b-a4b-it",
+      "expected_formula": "NdBRh3",
+      "extracted_formula": "NdBr3",
+      "property": "band_gap",
+      "greedy_reply": "The ambient bulk electronic band gap of $\\text{NdBr}_3$ is approximately $3.5\\text{ eV}$."
+    }
+  ]
+}
